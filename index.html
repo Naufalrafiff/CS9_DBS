@@ -1,0 +1,299 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@700;800;900&amp;family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#7e4736",
+                    "on-primary-container": "#ffeeea",
+                    "surface-bright": "#fff8f1",
+                    "on-tertiary-fixed": "#360f03",
+                    "primary-fixed-dim": "#ffb4a5",
+                    "secondary-fixed-dim": "#ffb689",
+                    "inverse-surface": "#353026",
+                    "on-secondary-fixed-variant": "#733500",
+                    "on-secondary-fixed": "#311300",
+                    "outline": "#926f68",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary-fixed-dim": "#feb59e",
+                    "tertiary-fixed": "#ffdbd0",
+                    "inverse-on-surface": "#faefe0",
+                    "background": "#fff8f1",
+                    "secondary-fixed": "#ffdbc8",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#ffb4a5",
+                    "surface-dim": "#e2d9ca",
+                    "on-primary": "#ffffff",
+                    "surface-container-highest": "#ebe1d2",
+                    "on-tertiary-container": "#ffeeea",
+                    "primary-container": "#d62300",
+                    "on-background": "#1f1b12",
+                    "surface-container-low": "#fcf2e3",
+                    "surface-container": "#f7edde",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#9a5f4c",
+                    "on-secondary-container": "#622c00",
+                    "secondary": "#984800",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#e7bdb5",
+                    "primary-fixed": "#ffdad3",
+                    "on-surface": "#1f1b12",
+                    "on-surface-variant": "#5d403a",
+                    "surface": "#fff8f1",
+                    "on-error-container": "#93000a",
+                    "on-tertiary-fixed-variant": "#6c3928",
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#fe8526",
+                    "surface-variant": "#ebe1d2",
+                    "on-tertiary": "#ffffff",
+                    "surface-container-high": "#f1e7d8",
+                    "on-primary-fixed": "#3e0400",
+                    "primary": "#a91a00",
+                    "surface-tint": "#b91d00",
+                    "on-primary-fixed-variant": "#8e1400"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "40px",
+                    "unit": "8px",
+                    "margin-mobile": "20px",
+                    "gutter": "16px",
+                    "section-gap": "80px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Be Vietnam Pro"],
+                    "headline-md": ["Epilogue"],
+                    "headline-xl": ["Epilogue"],
+                    "display-lg": ["Epilogue"],
+                    "body-md": ["Be Vietnam Pro"],
+                    "label-bold": ["Be Vietnam Pro"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-md": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.2", "fontWeight": "800"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "label-bold": ["14px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .text-outline-bk {
+            -webkit-text-stroke: 2px #502314;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased">
+<!-- TopAppBar -->
+<header class="bg-white dark:bg-stone-900 docked full-width top-0 border-b-4 border-[#502314] sticky z-50">
+<nav class="flex justify-between items-center w-full px-6 py-4 max-w-7xl mx-auto">
+<div class="flex items-center gap-8">
+<a class="text-2xl font-black text-[#D62300] italic font-['Epilogue'] uppercase tracking-tighter" href="#" style="">BURGER KING</a>
+<div class="hidden md:flex items-center gap-6">
+<a class="text-[#D62300] border-b-4 border-[#D62300] pb-1 font-['Epilogue'] font-black uppercase tracking-tighter text-sm" href="#" style="">Menu</a>
+<a class="text-[#502314] dark:text-stone-200 font-bold hover:text-[#D62300] transition-colors duration-200 font-['Epilogue'] uppercase tracking-tighter text-sm" href="#" style="">Offers</a>
+<a class="text-[#502314] dark:text-stone-200 font-bold hover:text-[#D62300] transition-colors duration-200 font-['Epilogue'] uppercase tracking-tighter text-sm" href="#" style="">Restaurants</a>
+<a class="text-[#502314] dark:text-stone-200 font-bold hover:text-[#D62300] transition-colors duration-200 font-['Epilogue'] uppercase tracking-tighter text-sm" href="#" style="">Delivery</a>
+</div>
+</div>
+<button class="bg-[#D62300] text-white px-6 py-2 rounded-full font-['Epilogue'] font-black uppercase tracking-tight Active: scale-95 transition-transform duration-150" style="">Order Now</button>
+</nav>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden pt-16 pb-24 px-6 md:px-12 bg-surface-container-low">
+<!-- Decorative Shapes -->
+<div class="absolute top-20 right-0 w-96 h-96 bg-secondary-container opacity-20 rounded-full blur-3xl -z-10"></div>
+<div class="absolute bottom-0 left-20 w-72 h-72 bg-primary-container opacity-10 rounded-full blur-2xl -z-10"></div>
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+<div class="flex flex-col items-start gap-8">
+<h1 class="font-display-lg text-display-lg text-primary uppercase leading-none" style="">
+                        FLAME-GRILLED <br> <span class="text-[#502314]" style="">SINCE 1954</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg" style="">
+                        You can't fake the flavor. Every Whopper is flame-grilled over real fire, because that's the only way to get that smoky, juicy taste you crave.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-[#D62300] text-white px-8 py-4 rounded-full font-['Epilogue'] font-black text-lg uppercase tracking-wider hover:scale-105 transition-transform shadow-lg" style="">Order Now</button>
+<button class="border-4 border-[#502314] text-[#502314] px-8 py-4 rounded-full font-['Epilogue'] font-black text-lg uppercase tracking-wider hover:bg-[#502314] hover:text-white transition-colors" style="">See Menu</button>
+</div>
+</div>
+<div class="relative">
+<img alt="The iconic BK Whopper burger" class="w-full h-auto drop-shadow-[0_35px_35px_rgba(80,35,20,0.4)] transform rotate-2 hover:rotate-0 transition-transform duration-500" data-alt="Close-up of a massive flame-grilled Whopper burger with fresh lettuce, tomatoes, and melting cheese on a toasted sesame bun" src="https://bkdelivery.co.id/static/website/img/whopper-new.95b2e99ea56e.png" style="">
+</div>
+</div>
+</section>
+<!-- Featured Menu -->
+<section class="py-24 px-6 md:px-12 bg-white">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div>
+<h2 class="font-headline-xl text-headline-xl text-[#502314] uppercase" style="">Crave-Worthy Classics</h2>
+<div class="h-2 w-32 bg-[#D62300] mt-2"></div>
+</div>
+<a class="font-label-bold text-label-bold text-[#D62300] flex items-center gap-2 hover:translate-x-2 transition-transform" href="#" style="">
+                        VIEW FULL MENU <span class="material-symbols-outlined" style="">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Whopper Card -->
+<div class="bg-surface-container rounded-[32px] overflow-hidden border-2 border-transparent hover:border-[#502314] transition-all group">
+<div class="h-64 overflow-hidden">
+<img alt="Whopper" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Macro photography of a flame-grilled beef patty with grill marks, melting cheese, and vibrant red tomatoes in a burger" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT_HtwbEfvgLxyzJ2NyKoC-DHGtqT-yZPP-ww&amp;s" style="">
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-headline-md text-[#502314] mb-2 uppercase" style="">Whopper</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6" style="">The King of Burgers. 1/4 lb of savory flame-grilled beef.</p>
+<button class="w-full bg-[#502314] text-white py-3 rounded-full font-['Epilogue'] font-bold uppercase hover:bg-[#D62300] transition-colors" style="">Add to Cart</button>
+</div>
+</div>
+<!-- Chicken Fries Card -->
+<div class="bg-surface-container rounded-[32px] overflow-hidden border-2 border-transparent hover:border-[#502314] transition-all group">
+<div class="h-64 overflow-hidden">
+<img alt="Chicken Fries" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Golden brown crispy breaded chicken strips served in a branded container with a side of dipping sauce" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRSzhUdUC0NZA3LmgZG1OPtPfsBAY5Q5Bt1sQ&amp;s" style="">
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-headline-md text-[#502314] mb-2 uppercase" style="">Chicken Fries</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6" style="">Crispy, spicy, and made for dipping. Best fries ever?</p>
+<button class="w-full bg-[#502314] text-white py-3 rounded-full font-['Epilogue'] font-bold uppercase hover:bg-[#D62300] transition-colors" style="">Add to Cart</button>
+</div>
+</div>
+<!-- Real Meals Card -->
+<div class="bg-surface-container rounded-[32px] overflow-hidden border-2 border-transparent hover:border-[#502314] transition-all group">
+<div class="h-64 overflow-hidden">
+<img alt="Real Meals" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Full meal deal including a burger, crispy french fries, and a large cold drink with condensation on the cup" src="https://media-order.bkdelivery.co.id/thumb/product_photo/2023/3/20/eqoizpw9lp2rly3sucsssv_product_details.jpg" style="">
+</div>
+<div class="p-8">
+<h3 class="font-headline-md text-headline-md text-[#502314] mb-2 uppercase" style="">Super float</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6" style="">Cola super float</p>
+<button class="w-full bg-[#502314] text-white py-3 rounded-full font-['Epilogue'] font-bold uppercase hover:bg-[#D62300] transition-colors" style="">Add to Cart</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- The BK Secret (Flame-Grilling) -->
+<section class="py-24 px-6 md:px-12 bg-[#502314] text-white">
+<div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+<div class="relative">
+<div class="absolute inset-0 bg-[#D62300] rounded-full filter blur-[80px] opacity-20"></div>
+<img alt="Flame grilling process" class="rounded-[40px] shadow-2xl relative z-10" data-alt="Intense orange and yellow flames licking up through a metal grill grate with charcoal embers glowing below" src="https://www.chowhound.com/img/gallery/every-single-burger-at-burger-king-ranked-worst-to-best/intro-1751482659.jpg" style="">
+<div class="absolute -bottom-6 -right-6 bg-[#D62300] p-8 rounded-2xl z-20 shadow-xl hidden lg:block">
+<p class="font-headline-md text-white leading-tight" style="">Many Buger, Much Fun</p>
+</div>
+</div>
+<div class="flex flex-col gap-10">
+<div>
+<span class="font-label-bold text-[#D62300] uppercase tracking-[0.2em]" style="">Our Secret Sauce</span>
+<h2 class="font-headline-xl text-headline-xl mt-4 leading-tight uppercase" style="">REAL FLAME. <br> REAL FLAVOR.</h2>
+</div>
+<div class="grid gap-8">
+<div class="flex gap-6 items-start">
+<div class="bg-white/10 p-4 rounded-xl">
+<span class="material-symbols-outlined text-[#D62300] text-4xl" data-weight="fill" style="">local_fire_department</span>
+</div>
+<div>
+<h4 class="font-headline-md text-2xl uppercase mb-2" style="">Flame-Grilled Since '54</h4>
+<p class="text-stone-300 font-body-md" style="">We’ve been flame-grilling our patties over real fire since we opened our doors. It’s the way burgers were meant to be made.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="bg-white/10 p-4 rounded-xl">
+<span class="material-symbols-outlined text-[#D62300] text-4xl" data-weight="fill" style="">restaurant</span>
+</div>
+<div>
+<h4 class="font-headline-md text-2xl uppercase mb-2" style="">Your Way, Every Time</h4>
+<p class="text-stone-300 font-body-md" style="">Extra onions? No pickles? We build every burger to order. It's your food, have it your way.</p>
+</div>
+</div>
+<div class="flex gap-6 items-start">
+<div class="bg-white/10 p-4 rounded-xl">
+<span class="material-symbols-outlined text-[#D62300] text-4xl" data-weight="fill" style="">verified</span>
+</div>
+<div>
+<h4 class="font-headline-md text-2xl uppercase mb-2" style="">Real Ingredients</h4>
+<p class="text-stone-300 font-body-md" style="">No artificial colors or flavors. Just fresh lettuce, ripe tomatoes, and savory beef.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- App Download Section -->
+<section class="py-24 px-6 md:px-12">
+<div class="max-w-7xl mx-auto bg-primary-container rounded-[48px] overflow-hidden flex flex-col md:flex-row items-center relative shadow-2xl">
+<!-- Background Pattern -->
+<div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#ffffff 2px, transparent 2px); background-size: 32px 32px;"></div>
+<div class="p-12 md:p-20 flex flex-col gap-6 md:w-1/2 relative z-10">
+<h2 class="font-display-lg text-white text-5xl md:text-6xl uppercase leading-tight" style="">DONT FORGET TO DOWNLOAD THE APP FOR ANY PROMOS</h2>
+<p class="text-white/90 text-xl font-body-lg" style="">Download the BK® App to earn Crowns on every dollar, access exclusive offers, and mobile order for pickup or delivery.</p>
+<div class="flex flex-wrap gap-4 mt-4">
+<button class="bg-[#502314] hover:bg-black transition-colors px-8 py-3 rounded-xl flex items-center gap-3" style="">
+<span class="material-symbols-outlined text-white text-3xl" data-weight="fill" style="">ios</span>
+<div class="text-left">
+<p class="text-[10px] text-white/70 uppercase leading-none" style="">Download on the</p>
+<p class="text-white font-bold leading-none" style="">App Store</p>
+</div>
+</button>
+<button class="bg-[#502314] hover:bg-black transition-colors px-8 py-3 rounded-xl flex items-center gap-3" style="">
+<span class="material-symbols-outlined text-white text-3xl" data-weight="fill" style="">play_arrow</span>
+<div class="text-left">
+<p class="text-[10px] text-white/70 uppercase leading-none" style="">Get it on</p>
+<p class="text-white font-bold leading-none" style="">Google Play</p>
+</div>
+</button>
+</div>
+</div>
+<div class="md:w-1/2 flex justify-center items-end relative z-10 px-12 md:px-0">
+<img alt="BK App on Phone" class="w-[300px] md:w-[400px] h-auto rounded-t-[40px] border-[12px] border-[#502314] border-b-0 shadow-2xl translate-y-8" data-alt="A smartphone held in a hand showing a colorful food delivery app interface with pictures of burgers and promotion banners" src="https://play-lh.googleusercontent.com/-M3FJlekedlBrzomiBN58ing670RNlMig0jl_PrWGgy7qcFhDEUkoFbuZ1oNa1MmHk8=w526-h296-rw" style="">
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#502314] w-full rounded-t-[32px] mt-12">
+<div class="w-full py-12 px-8 flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+<div class="flex flex-col items-center md:items-start gap-4">
+<span class="text-xl font-black text-[#D62300] font-['Epilogue'] uppercase italic tracking-tighter" style="">BURGER KING</span>
+<p class="font-['Epilogue'] text-sm font-bold text-white text-center md:text-left max-w-sm" style=""><br></p>
+</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-['Epilogue'] text-sm font-bold text-stone-300 hover:text-[#D62300] transition-colors" href="#" style="">Privacy Policy</a>
+<a class="font-['Epilogue'] text-sm font-bold text-stone-300 hover:text-[#D62300] transition-colors" href="#" style="">Terms of Service</a>
+<a class="font-['Epilogue'] text-sm font-bold text-stone-300 hover:text-[#D62300] transition-colors" href="#" style="">Accessibility</a>
+<a class="font-['Epilogue'] text-sm font-bold text-stone-300 hover:text-[#D62300] transition-colors" href="#" style="">Cookie Settings</a>
+</div>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-[#D62300] transition-colors" href="#" style="">
+<span class="material-symbols-outlined text-xl" style="">social_leaderboard</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-[#D62300] transition-colors" href="#" style="">
+<span class="material-symbols-outlined text-xl" style="">camera</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center text-white hover:bg-[#D62300] transition-colors" href="#" style="">
+<span class="material-symbols-outlined text-xl" style="">play_circle</span>
+</a>
+</div>
+</div>
+</footer>
+</body></html>
